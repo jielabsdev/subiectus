@@ -1,1 +1,8 @@
-{"rules": [{"action_pattern": "delete_.*", "behavior": "deny", "reason": "Destructive actions forbidden"}]}
+{
+  "version": "1.0",
+  "rules": [
+    {"action_pattern": "delete_.*", "behavior": "deny", "reason": "Destructive actions forbidden"},
+    {"action_pattern": "send_email", "behavior": "require_approval", "reason": "Requires human verification"},
+    {"action_pattern": "get_status", "behavior": "allow", "reason": "Safe diagnostic action"}
+  ]
+}
