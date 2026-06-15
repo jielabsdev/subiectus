@@ -1,5 +1,7 @@
 # Subiectus 🛡️
 
+<img src="docs/subiectus_logo.png" alt="Subiectus Logo" width="600px">
+
 **The C++ Backed Governance & Human-in-the-Loop Layer for AI Agents.**
 
 Subiectus is a high-performance, framework-agnostic safety layer that acts as a "Circuit Breaker" for your autonomous agents. By utilizing a high-speed C++ core, it provides real-time policy enforcement with minimal latency, forcing high-stakes actions to undergo human verification before committing to the environment.
